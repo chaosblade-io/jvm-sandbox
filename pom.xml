@@ -42,7 +42,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <sandbox.version>1.4.1-SNAPSHOT</sandbox.version>
+        <sandbox.version>1.4.2</sandbox.version>
     </properties>
 
     <profiles>
